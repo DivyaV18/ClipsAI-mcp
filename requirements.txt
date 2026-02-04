@@ -1,0 +1,23 @@
+# ClipsAI MCP Server Requirements
+
+# MCP SDK
+mcp>=0.9.0
+
+# ClipsAI library
+clipsai>=0.2.1
+
+# Additional dependencies that may be needed
+codecarbon
+
+# WhisperX (install from git - required for transcription)
+# Note: There may be version conflicts. Install manually:
+# pip install git+https://github.com/m-bain/whisperx.git
+
+# Note: System dependencies required:
+# - libmagic (Windows: pip install python-magic-bin)
+#   Linux: sudo apt-get install libmagic1
+#   macOS: brew install libmagic
+# - ffmpeg (required for media processing)
+#   Windows: Download from ffmpeg.org or use: choco install ffmpeg
+#   Linux: sudo apt-get install ffmpeg
+#   macOS: brew install ffmpeg

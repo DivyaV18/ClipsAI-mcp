@@ -1,0 +1,17 @@
+[project]
+name = "clipsai-mcp-server"
+version = "0.1.0"
+description = "MCP server for ClipsAI transcription and clip finding"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=0.9.0",
+    "clipsai>=0.2.1",
+    "whisperx @ git+https://github.com/m-bain/whisperx.git",
+    "python-magic-bin; sys_platform == 'win32'",
+    "imageio-ffmpeg>=0.5.0",
+]
+
+[tool.uv]
+dev-dependencies = []
+
